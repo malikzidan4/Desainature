@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="PT. Desainature Ciptakreasi Indonesia — Architecture, Interior, Artwork & Product Design Consultant and Contractor based in Bogor, West Java." />
+  <title>Desainature Ciptakreasi Indonesia — Architecture · Interior · Artwork</title>
+
+  <!-- Favicons (inline SVG placeholder) -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%231a1714'/><text y='24' x='5' font-size='22' font-family='Georgia' fill='%23b8965a'>N</text></svg>" />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/navbar.css" />
+  <link rel="stylesheet" href="css/sections.css" />
+</head>
+
+<body>
+
+<!-- ════════════════════════════════════════════════════════════════
+     NAVBAR
+════════════════════════════════════════════════════════════════ -->
+<header>
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#home" class="nav-logo" aria-label="Desainature Home">
+        <img src="images/logo.png" alt="Desainature Logo" style="height:38px;width:auto;" />
+        <div class="nav-logo-text">
+          <span class="nav-logo-name">Desainature</span>
+          <span class="nav-logo-tagline">Ciptakreasi Indonesia</span>
+        </div>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#culture">Culture</a></li>
+        <li class="nav-cta-wrap"><a href="#contact" class="nav-cta">Get in Touch</a></li>
+      </ul>
+
+      <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="nav-mobile" id="nav-mobile">
+    <a href="#about"    onclick="closeMobileNav()">About</a>
+    <a href="#services" onclick="closeMobileNav()">Services</a>
+    <a href="#projects" onclick="closeMobileNav()">Projects</a>
+    <a href="#culture"  onclick="closeMobileNav()">Culture</a>
+    <a href="#contact"  onclick="closeMobileNav()" style="color:var(--gold)">Get in Touch</a>
+  </div>
+</header>
+
+
+<!-- ════════════════════════════════════════════════════════════════
+     HERO
+════════════════════════════════════════════════════════════════ -->
+<section class="hero" id="home">
+  <div class="hero-bg">
+    <!-- SVG-based placeholder that evokes architectural contour lines 
+         matching the brand aesthetic — no external image required -->
+    <svg class="hero-bg-img" viewBox="0 0 1440 900" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+      <rect width="1440" height="900" fill="#2c2720"/>
+      <!-- Contour-like organic lines — echoing the brand cover art -->
+      <g stroke="#c8a870" stroke-width="0.8" fill="none" opacity="0.45">
+        <path d="M200,900 C300,750 450,650 500,550 C550,450 480,350 550,250 C620,150 750,100 900,80 C1050,60 1200,120 1350,200 C1440,260 1440,350 1440,450"/>
+        <path d="M150,900 C260,730 420,620 470,510 C520,400 455,310 530,210 C605,110 745,70 895,55 C1045,40 1205,100 1365,185 C1440,240 1440,330 1440,420"/>
+        <path d="M250,900 C340,770 480,680 530,590 C580,500 510,390 575,285 C640,180 760,130 905,110 C1050,90 1195,150 1340,225 C1440,280 1440,370 1440,480"/>
+        <path d="M100,900 C220,700 400,580 445,465 C490,350 430,270 510,175 C590,80 740,45 890,30 C1040,15 1210,75 1380,165 C1440,215 1440,305 1440,395"/>
+        <path d="M0,820 C120,680 330,560 380,440 C430,320 375,240 460,150 C545,60 720,30 875,20 C1030,10 1215,65 1395,150 C1440,185 1440,280 1440,370"/>
+        <path d="M0,900 C80,800 200,720 280,640 C360,560 330,460 420,370 C510,280 680,230 850,200 C1020,170 1220,200 1380,260 C1440,285 1440,370 1440,460"/>
+        <path d="M350,900 C420,800 520,730 570,640 C620,550 565,430 620,330 C675,230 790,170 930,145 C1070,120 1190,180 1310,260 C1390,310 1440,390 1440,500"/>
+        <path d="M0,750 C100,630 240,530 310,420 C380,310 345,220 430,135 C515,50 690,20 860,18 C1030,16 1230,75 1410,165"/>
+        <!-- Horizontal wave layers at bottom -->
+        <path d="M0,700 Q360,660 720,680 T1440,700"/>
+        <path d="M0,730 Q360,695 720,710 T1440,730"/>
+        <path d="M0,760 Q360,728 720,740 T1440,760"/>
+        <path d="M0,790 Q360,762 720,772 T1440,790"/>
+        <path d="M0,820 Q360,796 720,804 T1440,820"/>
+        <path d="M0,850 Q360,828 720,836 T1440,850"/>
+        <path d="M0,880 Q360,860 720,868 T1440,880"/>
+      </g>
+      <!-- Subtle warm glow at center -->
+      <radialGradient id="glow" cx="60%" cy="35%" r="45%">
+        <stop offset="0%" stop-color="#b8965a" stop-opacity="0.18"/>
+        <stop offset="100%" stop-color="#b8965a" stop-opacity="0"/>
+      </radialGradient>
+      <rect width="1440" height="900" fill="url(#glow)"/>
+    </svg>
+  </div>
+
+  <div class="hero-vignette"></div>
+
+  <div class="container hero-content">
+    <p class="hero-eyebrow">PT. Desainature Ciptakreasi Indonesia</p>
+    <h1 class="hero-title">
+      Where <em>Nature</em><br>Meets Design
+    </h1>
+    <p class="hero-sub">
+      Architecture, Interior, Artwork & Product — we craft spaces and objects where technical precision meets artistic vision, leaving a lasting impression.
+    </p>
+    <div class="hero-actions">
+      <a href="#projects" class="btn-primary"><span>View Our Work</span></a>
+      <a href="Company Profile FIX.pdf" class="btn-outline" download>Download Company Profile</a>
+      <a href="#contact"  class="btn-outline">Start a Project</a>
+    </div>
+  </div>
+
+  <div class="hero-scroll">
+    <span>Scroll</span>
+    <div class="hero-scroll-line"></div>
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════════════════════════════
+     ABOUT
+════════════════════════════════════════════════════════════════ -->
+<section class="about" id="about">
+  <div class="container">
+    <div class="about-grid">
+
+      <div class="about-left">
+        <p class="section-label reveal">Our Story</p>
+        <h2 class="about-intro reveal reveal-delay-1">
+          A creative studio built on experience, beauty, and craft.
+        </h2>
+        <p class="about-body reveal reveal-delay-2">
+          PT. Desainature Ciptakreasi Indonesia — formerly PT. Desainature Indonesia — is a consultant and contractor firm specialising in Architecture, Interior Design, Artwork, and Product creation. Our founders bring decades of hands-on experience managing diverse creative projects, forming the bedrock of everything we do.
+        </p>
+        <p class="about-body reveal reveal-delay-2">
+          With a team that is creative, innovative, and deeply experienced, we continuously deliver high-quality design work across residential, hospitality, commercial, and government sectors throughout Indonesia.
+        </p>
+
+        <div class="about-stats reveal reveal-delay-3">
+          <div>
+            <div class="stat-num" data-count="60" data-suffix="+">0+</div>
+            <div class="stat-label">Projects Delivered</div>
+          </div>
+          <div>
+            <div class="stat-num" data-count="15" data-suffix="+">0+</div>
+            <div class="stat-label">Years of Experience</div>
+          </div>
+          <div>
+            <div class="stat-num" data-count="4">0</div>
+            <div class="stat-label">Core Disciplines</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-right reveal reveal-delay-2">
+        <div class="about-img-main">
+          <!-- Architectural SVG placeholder representing the brand's organic contour aesthetic -->
+          <svg viewBox="0 0 600 800" xmlns="http://www.w3.org/2000/svg" style="height:100%;background:#e4ddd2">
+            <rect width="600" height="800" fill="#e0d8cc"/>
+            <g stroke="#b8965a" stroke-width="1" fill="none" opacity="0.6">
+              <path d="M100,800 C180,680 250,570 290,460 C330,350 310,250 370,160 C430,70 530,30 600,20"/>
+              <path d="M60,800 C145,665 220,545 265,430 C310,315 295,220 358,133 C421,46 525,15 600,10"/>
+              <path d="M140,800 C215,695 280,595 315,490 C350,385 328,280 385,188 C442,96 538,52 600,40"/>
+              <path d="M0,800 C85,668 165,548 215,430 C265,312 252,213 318,128 C384,43 492,8 600,0"/>
+              <path d="M180,800 C248,710 310,620 342,518 C374,416 350,308 402,214 C454,120 548,76 600,60"/>
+              <path d="M220,800 C280,724 340,646 368,546 C396,446 370,336 418,240 C466,144 555,102 600,85"/>
+              <path d="M0,650 Q200,610 400,635 T600,650"/>
+              <path d="M0,700 Q200,665 400,685 T600,700"/>
+              <path d="M0,730 Q200,699 400,715 T600,730"/>
+              <path d="M0,760 Q200,731 400,745 T600,760"/>
+            </g>
+            <!-- Central diamond decoration -->
+            <polygon points="300,320 340,380 300,440 260,380" stroke="#b8965a" stroke-width="1.5" fill="none" opacity="0.5"/>
+            <polygon points="300,340 328,380 300,420 272,380" stroke="#b8965a" stroke-width="0.8" fill="none" opacity="0.35"/>
+            <circle cx="300" cy="380" r="4" fill="#b8965a" opacity="0.6"/>
+            <text x="300" y="230" text-anchor="middle" font-family="Georgia,serif" font-size="13" fill="#8c6e3a" letter-spacing="4" opacity="0.7">DESAINATURE</text>
+            <text x="300" y="252" text-anchor="middle" font-family="Georgia,serif" font-size="8.5" fill="#8c6e3a" letter-spacing="3" opacity="0.5">CIPTAKREASI INDONESIA</text>
+          </svg>
+        </div>
+
+        <div class="about-img-accent">
+          <svg viewBox="0 0 360 270" xmlns="http://www.w3.org/2000/svg" style="height:100%;background:#1a1714">
+            <rect width="360" height="270" fill="#1a1714"/>
+            <g stroke="#b8965a" stroke-width="0.9" fill="none" opacity="0.55">
+              <path d="M0,270 C60,210 120,160 160,110 C200,60 210,20 360,10"/>
+              <path d="M0,240 C65,185 128,138 170,90 C212,42 218,10 360,0"/>
+              <path d="M0,270 Q180,230 360,250"/>
+              <path d="M0,255 Q180,218 360,237"/>
+            </g>
+            <text x="180" y="145" text-anchor="middle" font-family="Georgia,serif" font-size="48" font-weight="300" fill="#b8965a" opacity="0.15">N+</text>
+            <text x="180" y="175" text-anchor="middle" font-family="Helvetica,sans-serif" font-size="9" fill="#b8965a" letter-spacing="4" opacity="0.5">EST. BOGOR</text>
+          </svg>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════════════════════════════
+     SERVICES
+════════════════════════════════════════════════════════════════ -->
+<section class="services" id="services">
+  <div class="container">
+    <div class="services-head">
+      <div>
+        <p class="section-label reveal">What We Do</p>
+        <h2 class="section-title reveal reveal-delay-1" style="color:var(--cream)">Our Core<br><em style="font-style:italic;color:var(--gold-light)">Disciplines</em></h2>
+      </div>
+      <p class="services-sub reveal reveal-delay-2">
+        From concept to construction, we handle every phase with precision, creativity, and an unwavering commitment to quality.
+      </p>
+    </div>
+
+    <div class="services-grid">
+      <!-- Architecture -->
+      <div class="service-card reveal">
+        <div class="service-num">01</div>
+        <svg class="service-icon" viewBox="0 0 42 42" fill="none" stroke="currentColor" stroke-width="1.2">
+          <polygon points="21,4 38,36 4,36"/>
+          <line x1="21" y1="4" x2="21" y2="36"/>
+          <line x1="12" y1="22" x2="30" y2="22"/>
+        </svg>
+        <h3 class="service-name">Architecture</h3>
+        <p class="service-desc">Residential homes, commercial buildings, office towers, and mixed-use developments — designed with purpose and built to endure.</p>
+      </div>
+
+      <!-- Interior -->
+      <div class="service-card reveal reveal-delay-1">
+        <div class="service-num">02</div>
+        <svg class="service-icon" viewBox="0 0 42 42" fill="none" stroke="currentColor" stroke-width="1.2">
+          <rect x="6" y="6" width="30" height="30"/>
+          <rect x="13" y="13" width="16" height="16"/>
+          <line x1="6" y1="21" x2="13" y2="21"/>
+          <line x1="29" y1="21" x2="36" y2="21"/>
+        </svg>
+        <h3 class="service-name">Interior Design</h3>
+        <p class="service-desc">Hospitality interiors, corporate offices, luxury residences — spaces that balance aesthetics with the way people live and work.</p>
+      </div>
+
+      <!-- Artwork -->
+      <div class="service-card reveal reveal-delay-2">
+        <div class="service-num">03</div>
+        <svg class="service-icon" viewBox="0 0 42 42" fill="none" stroke="currentColor" stroke-width="1.2">
+          <circle cx="21" cy="21" r="14"/>
+          <path d="M21,7 C21,7 28,14 28,21 C28,28 21,35 21,35"/>
+          <path d="M7,21 C7,21 14,14 21,14 C28,14 35,21 35,21"/>
+        </svg>
+        <h3 class="service-name">Artwork & Sculpture</h3>
+        <p class="service-desc">Custom wall artworks, decorative sculptures, and statement installations for hotels, apartments, and landmark properties.</p>
+      </div>
+
+      <!-- Furniture & Product -->
+      <div class="service-card reveal reveal-delay-3">
+        <div class="service-num">04</div>
+        <svg class="service-icon" viewBox="0 0 42 42" fill="none" stroke="currentColor" stroke-width="1.2">
+          <rect x="8" y="16" width="26" height="12"/>
+          <line x1="12" y1="28" x2="12" y2="36"/>
+          <line x1="30" y1="28" x2="30" y2="36"/>
+          <line x1="8" y1="20" x2="34" y2="20"/>
+        </svg>
+        <h3 class="service-name">Furniture & Product</h3>
+        <p class="service-desc">Custom furniture, decorative lamps, signage, and bespoke interior products — each piece designed as an integral part of the whole.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════════════════════════════
+     PROJECTS
+════════════════════════════════════════════════════════════════ -->
+<section class="projects" id="projects">
+  <div class="container">
+    <div class="projects-head">
+      <div>
+        <p class="section-label reveal">Selected Work</p>
+        <h2 class="section-title reveal reveal-delay-1">Featured<br><em style="font-style:italic">Projects</em></h2>
+      </div>
+      <a href="#contact" class="btn-outline reveal reveal-delay-2" style="align-self:flex-end">All Projects</a>
+    </div>
+
+    <div class="projects-list">
+
+      <!-- PROJECT 1 — Raffles Hotel -->
+      <div class="project-item">
+        <div class="project-row">
+          <span class="proj-num">01</span>
+          <span class="proj-name">Raffles Hotel, Ciputra World Jakarta</span>
+          <span class="proj-type">Artwork · Sculpture · Wall Installation</span>
+          <span class="proj-arrow">
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M4 10h12M11 5l5 5-5 5"/>
+            </svg>
+          </span>
+        </div>
+        <div class="project-hover-img">
+          <svg viewBox="0 0 220 150" xmlns="http://www.w3.org/2000/svg">
+            <rect width="220" height="150" fill="#2c1f0e"/>
+            <g stroke="#d4b07a" stroke-width="0.9" fill="none" opacity="0.7">
+              <path d="M10,140 C40,100 80,70 110,50 C140,30 170,20 210,15"/>
+              <path d="M10,130 C42,94 84,65 115,44 C146,23 174,14 210,10"/>
+              <path d="M10,150 C38,106 76,74 105,56 C134,38 166,26 210,20"/>
+              <!-- Swirling organic shapes suggesting the relief artwork -->
+              <ellipse cx="80" cy="90" rx="30" ry="20" transform="rotate(-20,80,90)" opacity="0.4"/>
+              <ellipse cx="110" cy="70" rx="22" ry="14" transform="rotate(-30,110,70)" opacity="0.35"/>
+              <path d="M50,120 Q90,70 130,60 Q160,55 180,40" opacity="0.5"/>
+            </g>
+            <text x="110" y="136" text-anchor="middle" font-family="Georgia,serif" font-size="9" fill="#d4b07a" letter-spacing="2" opacity="0.7">RAFFLES HOTEL · JAKARTA</text>
+          </svg>
+        </div>
+      </div>
+
+      <!-- PROJECT 2 — Tokopedia Tower -->
+      <div class="project-item">
+        <div class="project-row">
+          <span class="proj-num">02</span>
+          <span class="proj-name">Tokopedia Tower, Ciputra World Jakarta 1</span>
+          <span class="proj-type">Large-Scale Artwork · Fish Installation</span>
+          <span class="proj-arrow">
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M4 10h12M11 5l5 5-5 5"/>
+            </svg>
+          </span>
+        </div>
+        <div class="project-hover-img">
+          <svg viewBox="0 0 220 150" xmlns="http://www.w3.org/2000/svg">
+            <rect width="220" height="150" fill="#d8c9a8"/>
+            <!-- Stylised fish school inspired by the real installation -->
+            <g fill="#4a7a4a" opacity="0.55">
+              <ellipse cx="110" cy="60" rx="18" ry="7" transform="rotate(-20,110,60)"/>
+              <ellipse cx="90"  cy="50" rx="14" ry="5" transform="rotate(-15,90,50)"/>
+              <ellipse cx="130" cy="45" rx="12" ry="4" transform="rotate(-25,130,45)"/>
+              <ellipse cx="75"  cy="65" rx="10" ry="4" transform="rotate(-10,75,65)"/>
+              <ellipse cx="145" cy="55" rx="11" ry="4" transform="rotate(-30,145,55)"/>
+              <ellipse cx="155" cy="70" rx="9"  ry="3" transform="rotate(-35,155,70)"/>
+            </g>
+            <g fill="#b8965a" opacity="0.6">
+              <ellipse cx="100" cy="80" rx="16" ry="6" transform="rotate(-18,100,80)"/>
+              <ellipse cx="120" cy="90" rx="13" ry="5" transform="rotate(-22,120,90)"/>
+              <ellipse cx="80"  cy="90" rx="10" ry="4" transform="rotate(-12,80,90)"/>
+              <ellipse cx="140" cy="80" rx="12" ry="4" transform="rotate(-28,140,80)"/>
+            </g>
+            <text x="110" y="136" text-anchor="middle" font-family="Georgia,serif" font-size="9" fill="#1a1714" letter-spacing="2" opacity="0.6">TOKOPEDIA TOWER · JAKARTA</text>
+          </svg>
+        </div>
+      </div>
+
+      <!-- PROJECT 3 — Holiday Inn Kemayoran -->
+      <div class="project-item">
+        <div class="project-row">
+          <span class="proj-num">03</span>
+          <span class="proj-name">Holiday Inn Kemayoran</span>
+          <span class="proj-type">Interior · Artwork · Soft Furnishing · Decorative Lamp</span>
+          <span class="proj-arrow">
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M4 10h12M11 5l5 5-5 5"/>
+            </svg>
+          </span>
+        </div>
+        <div class="project-hover-img">
+          <svg viewBox="0 0 220 150" xmlns="http://www.w3.org/2000/svg">
+            <rect width="220" height="150" fill="#1a1714"/>
+            <!-- Hotel bar / interior suggestion -->
+            <g stroke="#b8965a" stroke-width="0.8" fill="none" opacity="0.5">
+              <rect x="20" y="20" width="180" height="90"/>
+              <!-- Shelving lines -->
+              <line x1="20" y1="50" x2="200" y2="50"/>
+              <line x1="20" y1="70" x2="200" y2="70"/>
+              <line x1="20" y1="90" x2="200" y2="90"/>
+              <!-- Vertical dividers -->
+              <line x1="60"  y1="20" x2="60"  y2="110"/>
+              <line x1="100" y1="20" x2="100" y2="110"/>
+              <line x1="140" y1="20" x2="140" y2="110"/>
+              <line x1="180" y1="20" x2="180" y2="110"/>
+              <!-- Tree artwork suggestion -->
+              <path d="M30,110 C35,85 32,65 38,50" stroke-width="0.7"/>
+              <path d="M38,50 C32,40 26,34 35,28"/>
+              <path d="M38,50 C44,38 50,32 42,24"/>
+            </g>
+            <text x="110" y="136" text-anchor="middle" font-family="Georgia,serif" font-size="9" fill="#b8965a" letter-spacing="2" opacity="0.7">HOLIDAY INN · KEMAYORAN</text>
+          </svg>
+        </div>
+      </div>
+
+      <!-- PROJECT 4 — DoubleTree by Hilton -->
+      <div class="project-item">
+        <div class="project-row">
+          <span class="proj-num">04</span>
+          <span class="proj-name">DoubleTree by Hilton Kemayoran</span>
+          <span class="proj-type">Artwork · Lobby Lift · All Day Dining</span>
+          <span class="proj-arrow">
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M4 10h12M11 5l5 5-5 5"/>
+            </svg>
+          </span>
+        </div>
+        <div class="project-hover-img">
+          <svg viewBox="0 0 220 150" xmlns="http://www.w3.org/2000/svg">
+            <rect width="220" height="150" fill="#f5f0e8"/>
+            <!-- Tree silhouettes from lobby lift artwork -->
+            <g stroke="#3d2e1a" stroke-width="1" fill="none" opacity="0.55">
+              <line x1="60"  y1="130" x2="60"  y2="60"/>
+              <line x1="60"  y1="60"  x2="40"  y2="30"/>
+              <line x1="60"  y1="60"  x2="80"  y2="25"/>
+              <line x1="60"  y1="60"  x2="50"  y2="20"/>
+              <line x1="40"  y1="30"  x2="25"  y2="15"/>
+              <line x1="40"  y1="30"  x2="50"  y2="12"/>
+              <line x1="80"  y1="25"  x2="68"  y2="10"/>
+              <line x1="80"  y1="25"  x2="92"  y2="10"/>
+              <line x1="110" y1="130" x2="110" y2="70"/>
+              <line x1="110" y1="70"  x2="92"  y2="38"/>
+              <line x1="110" y1="70"  x2="128" y2="32"/>
+              <line x1="92"  y1="38"  x2="78"  y2="18"/>
+              <line x1="128" y1="32"  x2="142" y2="14"/>
+              <line x1="155" y1="130" x2="155" y2="80"/>
+              <line x1="155" y1="80"  x2="140" y2="50"/>
+              <line x1="155" y1="80"  x2="168" y2="48"/>
+              <line x1="140" y1="50"  x2="130" y2="28"/>
+              <line x1="168" y1="48"  x2="178" y2="22"/>
+            </g>
+            <text x="110" y="143" text-anchor="middle" font-family="Georgia,serif" font-size="9" fill="#3d2e1a" letter-spacing="2" opacity="0.6">DOUBLETREE HILTON · JAKARTA</text>
+          </svg>
+        </div>
+      </div>
+
+      <!-- PROJECT 5 — Solo Baru House -->
+      <div class="project-item">
+        <div class="project-row">
+          <span class="proj-num">05</span>
+          <span class="proj-name">Solo Baru Private Residence</span>
+          <span class="proj-type">Artwork · Sculpture · Relief · Custom Furniture</span>
+          <span class="proj-arrow">
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M4 10h12M11 5l5 5-5 5"/>
+            </svg>
+          </span>
+        </div>
+        <div class="project-hover-img">
+          <svg viewBox="0 0 220 150" xmlns="http://www.w3.org/2000/svg">
+            <rect width="220" height="150" fill="#c8b99a"/>
+            <!-- Lion head relief suggestion -->
+            <g stroke="#1a1714" stroke-width="0.9" fill="none" opacity="0.5">
+              <circle cx="110" cy="70" r="35"/>
+              <circle cx="110" cy="70" r="22"/>
+              <!-- mane lines -->
+              <path d="M88,48 Q75,42 72,55"/>
+              <path d="M95,42 Q90,30 100,28"/>
+              <path d="M110,40 Q110,26 118,26"/>
+              <path d="M125,44 Q133,32 140,40"/>
+              <path d="M132,54 Q145,50 146,62"/>
+              <path d="M132,82 Q146,85 144,96"/>
+              <path d="M122,93 Q128,105 118,110"/>
+              <path d="M98,95 Q92,108 102,112"/>
+              <path d="M88,84 Q74,88 74,100"/>
+              <path d="M84,68 Q70,65 70,76"/>
+              <!-- Eyes -->
+              <circle cx="102" cy="64" r="4"/>
+              <circle cx="118" cy="64" r="4"/>
+              <path d="M105,78 Q110,83 115,78"/>
+            </g>
+            <text x="110" y="136" text-anchor="middle" font-family="Georgia,serif" font-size="9" fill="#1a1714" letter-spacing="2" opacity="0.6">SOLO BARU RESIDENCE</text>
+          </svg>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════════════════════════════
+     CULTURE / VALUES
+════════════════════════════════════════════════════════════════ -->
+<section class="culture" id="culture">
+  <div class="container">
+    <div class="culture-inner">
+      <div class="culture-left">
+        <p class="section-label reveal">How We Work</p>
+        <h2 class="section-title reveal reveal-delay-1">Our Culture &amp;<br><em style="font-style:italic">Core Values</em></h2>
+        <div class="gold-line reveal reveal-delay-2"></div>
+        <p class="culture-body-text reveal reveal-delay-2">
+          At Desainature, culture is not a document — it is the lived experience of every project we take on. These principles guide every decision, from client conversations to the final installation.
+        </p>
+      </div>
+
+      <div class="values-grid reveal reveal-delay-1">
+
+        <div class="value-card">
+          <div class="value-title">Ownership</div>
+          <div class="value-desc">We take full responsibility for the company and every piece of work we produce.</div>
+        </div>
+
+        <div class="value-card">
+          <div class="value-title">Integrity</div>
+          <div class="value-desc">We speak truthfully and we do exactly what we say we will do.</div>
+        </div>
+
+        <div class="value-card">
+          <div class="value-title">Communication</div>
+          <div class="value-desc">We embed positive values into our team and prioritise collective deliberation.</div>
+        </div>
+
+        <div class="value-card">
+          <div class="value-title">Commitment</div>
+          <div class="value-desc">We dedicate ourselves to the success of the company by staying true to our vision and mission.</div>
+        </div>
+
+        <div class="value-card">
+          <div class="value-title">Excellence</div>
+          <div class="value-desc">We deliver products and services of the highest quality — with lasting added value for our clients.</div>
+        </div>
+
+        <div class="value-card">
+          <div class="value-title">Teamwork</div>
+          <div class="value-desc">We are both team members and team leaders, working together to reach shared goals.</div>
+        </div>
+
+        <div class="value-card">
+          <div class="value-title">Balance</div>
+          <div class="value-desc">Spiritual, social, family, and financial wellbeing are all equally important to us.</div>
+        </div>
+
+        <div class="value-card">
+          <div class="value-title">Education</div>
+          <div class="value-desc">We continuously educate and improve our team, combining innovation with the elements of beauty.</div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════════════════════════════
+     CONTACT
+════════════════════════════════════════════════════════════════ -->
+<section class="contact" id="contact">
+  <div class="contact-bg-text">Desainature</div>
+
+  <div class="container">
+    <div class="contact-grid">
+
+      <div class="contact-left reveal">
+        <p class="section-label">Let's Connect</p>
+        <h2 class="contact-title">
+          Let's Build<br>Something <em>Beautiful</em>
+        </h2>
+        <p class="contact-desc">
+          Whether you're envisioning a luxury hospitality space, a landmark artwork installation, or a refined private residence — we'd love to hear your project. Send us a message and we'll continue the conversation on WhatsApp.
+        </p>
+
+        <ul class="contact-info-list">
+          <li class="contact-info-item">
+            <div class="contact-info-icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                <path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+              </svg>
+            </div>
+            <div>
+              <div class="contact-info-label">Address</div>
+              <div class="contact-info-value">Jalan Raya Pemuda No. 123, Sasak Panjang<br>Tajurhalang, Kab. Bogor, Jawa Barat</div>
+            </div>
+          </li>
+          <li class="contact-info-item">
+            <div class="contact-info-icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+              </svg>
+            </div>
+            <div>
+              <div class="contact-info-label">Phone / WhatsApp</div>
+              <div class="contact-info-value">+62 815 9763 368</div>
+            </div>
+          </li>
+          <li class="contact-info-item">
+            <div class="contact-info-icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+              </svg>
+            </div>
+            <div>
+              <div class="contact-info-label">Email</div>
+              <div class="contact-info-value">desainature.Indonesia@gmail.com</div>
+            </div>
+          </li>
+          <li class="contact-info-item">
+            <div class="contact-info-icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+              </svg>
+            </div>
+            <div>
+              <div class="contact-info-label">Business Reg.</div>
+              <div class="contact-info-value">NIB 1402230077609 · NPWP 62.852.682.4-403.000</div>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Form -->
+      <div class="reveal reveal-delay-2">
+        <form class="contact-form" id="contact-form" novalidate>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="f-name">Full Name *</label>
+              <input class="form-input" type="text" id="f-name" name="name" placeholder="Your name" required />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="f-phone">WhatsApp Number</label>
+              <input class="form-input" type="tel" id="f-phone" name="phone" placeholder="+62 8xx xxxx xxxx" />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="f-service">Service of Interest</label>
+            <select class="form-select" id="f-service" name="service">
+              <option value="">Select a service…</option>
+              <option value="Architecture">Architecture</option>
+              <option value="Interior Design">Interior Design</option>
+              <option value="Artwork &amp; Sculpture">Artwork &amp; Sculpture</option>
+              <option value="Furniture &amp; Product">Furniture &amp; Product</option>
+              <option value="Full Project">Full Project (Multiple Disciplines)</option>
+              <option value="Other">Other / General Inquiry</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="f-msg">Your Message *</label>
+            <textarea class="form-textarea" id="f-msg" name="message" placeholder="Tell us about your project — location, scale, timeline, vision…" required></textarea>
+          </div>
+
+          <button type="submit" class="form-submit">
+            <span class="wa-text">
+              <!-- WhatsApp icon -->
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+              </svg>
+              Send via WhatsApp
+            </span>
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M4 10h12M11 5l5 5-5 5"/>
+            </svg>
+          </button>
+
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════════════════════════════
+     FOOTER
+════════════════════════════════════════════════════════════════ -->
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <p class="footer-copy">
+        &copy; 2024 PT. Desainature Ciptakreasi Indonesia. All rights reserved.
+      </p>
+      <ul class="footer-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+
+<!-- Scripts -->
+<script src="js/main.js"></script>
+</body>
+</html>

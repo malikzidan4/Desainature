@@ -1,0 +1,49 @@
+<!-- ================================================================
+     NAVBAR — navbar.html (include as partial)
+     ================================================================ -->
+<header>
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <!-- Logo -->
+      <a href="#home" class="nav-logo" aria-label="Desainature Home">
+        <div class="nav-logo-mark">
+          <svg viewBox="0 0 38 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="1" y="1" width="36" height="36" stroke="#b8965a" stroke-width="1"/>
+            <text x="19" y="27" text-anchor="middle" font-family="Georgia,serif" font-size="20" font-weight="400" fill="#1a1714">N</text>
+            <line x1="28" y1="10" x2="36" y2="10" stroke="#4a9c3a" stroke-width="2.5"/>
+            <line x1="28" y1="16" x2="36" y2="16" stroke="#4a9c3a" stroke-width="2.5"/>
+          </svg>
+        </div>
+        <div class="nav-logo-text">
+          <span class="nav-logo-name">Desainature</span>
+          <span class="nav-logo-tagline">Ciptakreasi Indonesia</span>
+        </div>
+      </a>
+
+      <!-- Desktop Links -->
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#culture">Culture</a></li>
+        <li class="nav-cta-wrap"><a href="#contact" class="nav-cta">Get in Touch</a></li>
+      </ul>
+
+      <!-- Hamburger -->
+      <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile menu -->
+  <div class="nav-mobile" id="nav-mobile">
+    <a href="#about"    onclick="closeMobileNav()">About</a>
+    <a href="#services" onclick="closeMobileNav()">Services</a>
+    <a href="#projects" onclick="closeMobileNav()">Projects</a>
+    <a href="#culture"  onclick="closeMobileNav()">Culture</a>
+    <a href="#contact"  onclick="closeMobileNav()" style="color:var(--gold)">Get in Touch</a>
+  </div>
+</header>
